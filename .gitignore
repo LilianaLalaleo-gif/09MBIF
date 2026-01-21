@@ -1,0 +1,18 @@
+# Datos
+data/
+results/
+
+# Conda / Python
+.env
+*.pyc
+__pycache__/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Temporales
+*.tmp
+
